@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-mysql-optimization",
+    "description": "VICIdial MySQL Optimization: Queries, Indexes & Tuning",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "mysql",
+        "optimization"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-mysql-optimization/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialMysqlOptimization\\": "src/"
+        }
+    }
+}
